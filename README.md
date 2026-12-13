@@ -6,9 +6,13 @@ Built by **Muhammad Hussain ([mhussain360](https://www.linkedin.com/in/mhussain3
 
 ## See it in action
 
-| A clean scan (all ✅) | The detection test on harmless dummy files (🚨 FOUND) |
-|---|---|
-| ![A clean scan](screenshots/clean_example.png) | ![Detection test](screenshots/detection_run.png) |
+**Example scan** (sample names only, for illustration):
+
+![Example scan with sample names](screenshots/example_full_run.png)
+
+**Detection test on harmless dummy files** (fake files made for testing, not real malware):
+
+![Detection test on harmless dummy files](screenshots/detection_run.png)
 
 ## Download and run
 
