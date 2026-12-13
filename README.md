@@ -4,6 +4,16 @@ A free, single-file, **read-only** checker for the **"AI Hulud"** malware campai
 
 Built by **Muhammad Hussain ([mhussain360](https://www.linkedin.com/in/mhussain360))**. If it helps you, share it so others stay safe.
 
+## Is it safe to run?
+
+Yes. It was built to be safe to run on any machine:
+
+- **Read-only.** It only reads files and folder names. It never changes, deletes, uploads or runs anything, and never executes code from any repo.
+- **No install, no dependencies.** One Python file using only the standard library, so there is nothing extra to download or trust.
+- **Short and auditable.** About 500 lines of plain Python. Open `hulud_scan.py` and read it before you run it.
+- **Your token stays yours.** It never asks you to paste a token into the script, and never prints, saves or sends it anywhere except GitHub's own API. A read-only token is all it needs.
+- **Nothing leaves your machine** except read requests to `api.github.com` (only for the GitHub check). No telemetry, no analytics, no other servers.
+
 ## See it in action
 
 **Example scan** (sample names only, for illustration):
